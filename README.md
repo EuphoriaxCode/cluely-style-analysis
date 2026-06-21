@@ -11,6 +11,8 @@ It is made to hand to an AI website generator so it can create a similar-feeling
 - [Reusable design tokens](tokens/style-tokens.json)
 - [AI website generator prompt](prompts/ai-website-generator-brief.md)
 - [Visual asset prompts](prompts/visual-asset-briefs.md)
+- [Euphoriax UEFN Tool landing page brief](product-briefs/euphoriax-uefn-tool-landing-page-brief.md)
+- [Euphoriax UEFN Tool AI prompt](product-briefs/euphoriax-uefn-tool-ai-prompt.md)
 - [Landing page structure example](examples/landing-page-structure.md)
 - [Originality and usage notice](NOTICE.md)
 
