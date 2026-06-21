@@ -1,0 +1,123 @@
+{
+  "meta": {
+    "name": "cluely-inspired-style-tokens",
+    "source": "Public visual analysis of https://cluely.com/",
+    "analyzedAt": "2026-06-21",
+    "usage": "Use as inspiration for a distinct product site. Do not copy Cluely assets, code, logo, screenshots, or exact copy."
+  },
+  "color": {
+    "ink": "#040406",
+    "nearBlack": "#0B0C0E",
+    "panelBlack": "#1C1D22",
+    "panelSlate": "#2E3038",
+    "panelSlate2": "#2E3039",
+    "white": "#FFFFFF",
+    "pageMist": "#F9FAFB",
+    "cardMist": "#F2F4F9",
+    "softSilver": "#DDE2EE",
+    "midSilver": "#BBC5DD",
+    "lineSilver": "#E8E9EC",
+    "mutedText": "#5E616E",
+    "softText": "#798190",
+    "primaryBlue": "#3388FF",
+    "primaryBlueLight": "#80B5FF",
+    "actionBlue": "#1B73EE",
+    "deepBlue": "#144EC2",
+    "success": "#2CB463",
+    "warningWarm": "#F6C36A"
+  },
+  "gradient": {
+    "heroSky": "linear-gradient(180deg, #49A8FD 0%, #BFEAF2 58%, #FFFFFF 100%)",
+    "primaryButton": "linear-gradient(180deg, #80B5FF 0%, #3388FF 97%)",
+    "silverCard": "radial-gradient(92% 126% at 50% 100%, #DDE2EE 59%, #BBC5DD 100%)",
+    "footerBand": "linear-gradient(180deg, #DDE2EE 0%, #DDE2EE 80%, #FFFFFF 100%)",
+    "darkPanel": "linear-gradient(180deg, #2E3038 0%, #1C1D22 100%)",
+    "lightPanel": "linear-gradient(180deg, #F9F9FA 0%, #E8E9EC 100%)"
+  },
+  "typography": {
+    "displayFamily": "\"EB Garamond\", \"Cormorant Garamond\", Georgia, serif",
+    "sansFamily": "\"Geist\", \"Inter\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+    "monoFamily": "\"SF Mono\", \"Geist Mono\", ui-monospace, Menlo, Consolas, monospace",
+    "heroH1": {
+      "desktop": {
+        "fontSize": "72px",
+        "lineHeight": "0.98",
+        "fontWeight": 300,
+        "letterSpacing": "0"
+      },
+      "mobile": {
+        "fontSize": "40px",
+        "lineHeight": "1.02",
+        "fontWeight": 300,
+        "letterSpacing": "0"
+      }
+    },
+    "sectionH2": {
+      "desktop": {
+        "fontSize": "44px",
+        "lineHeight": "1.08",
+        "fontWeight": 500,
+        "letterSpacing": "0"
+      },
+      "mobile": {
+        "fontSize": "30px",
+        "lineHeight": "1.12",
+        "fontWeight": 500,
+        "letterSpacing": "0"
+      }
+    },
+    "body": {
+      "fontSize": "15px",
+      "lineHeight": "1.55",
+      "fontWeight": 400
+    },
+    "caption": {
+      "fontSize": "12px",
+      "lineHeight": "1.35",
+      "fontWeight": 500
+    },
+    "button": {
+      "fontSize": "13px",
+      "lineHeight": "1",
+      "fontWeight": 500
+    }
+  },
+  "radius": {
+    "tiny": "4px",
+    "small": "6px",
+    "medium": "10px",
+    "large": "16px",
+    "card": "20px",
+    "display": "24px",
+    "pill": "999px"
+  },
+  "spacing": {
+    "base": "4px",
+    "navHeight": "52px",
+    "heroMinHeightDesktop": "780px",
+    "heroMinHeightMobile": "560px",
+    "containerMax": "1120px",
+    "sectionYDesktop": "160px",
+    "sectionYMobile": "92px",
+    "cardGap": "28px"
+  },
+  "shadow": {
+    "smallButton": "0 6px 14px rgba(4, 4, 6, 0.18)",
+    "heroMockup": "0 28px 80px rgba(4, 20, 42, 0.32), 0 8px 24px rgba(4, 20, 42, 0.18)",
+    "softCard": "-18px -9px 33px rgba(255, 255, 255, 0.50), 10px 20px 20px rgba(121, 140, 182, 0.20), 15px 15px 39px rgba(178, 194, 221, 0.90), inset 2px 2px 1px rgba(255, 255, 255, 0.56)",
+    "floatingKey": "0 16px 40px rgba(121, 140, 182, 0.35)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.4, 0, 0.2, 1)",
+    "base": "220ms cubic-bezier(0.4, 0, 0.2, 1)",
+    "slow": "700ms cubic-bezier(0, 0, 0.2, 1)",
+    "heroReveal": "900ms cubic-bezier(0.16, 1, 0.3, 1)"
+  },
+  "layout": {
+    "heroAlignment": "centered",
+    "heroTreatment": "cinematic scenic background with product mockup foreground",
+    "sectionTreatment": "white page, sparse copy, visual-first cards",
+    "footerTreatment": "pale silver-blue band with compact CTA and tiny link columns"
+  }
+}
+
